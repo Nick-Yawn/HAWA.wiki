@@ -8,6 +8,7 @@ As a logged-in user...
 - R - I can view my projects
 - U - I can add or edit the project title, repository link, and live link.
 - D - and project creator, I can delete my project if I choose to and I am absolutely sure
+
 # 2: Features
 
 As a logged in user that has accessed a project...
@@ -15,7 +16,9 @@ As a logged in user that has accessed a project...
 - R - I can clearly see the current features defined for a project
 - U - I can edit the name of features
 - D - I can remove features from a project
+
 # 3: Routes
+
 - C - 
 - R - 
 - U - 
