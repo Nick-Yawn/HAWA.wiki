@@ -41,7 +41,7 @@ As a logged in user that has accessed a project...
 # 7: Sharing
 - C - As the creator of a project on HAWA, I can add my teammates a project.
 - R - As a user, I can see the other users on a project
-- D - As the creator of a project, I can remove a user from it
+- D - As the creator of a project, I can remove a user from the project
 # 8: Reviews
 
 # 9: Changelog
