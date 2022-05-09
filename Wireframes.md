@@ -1,6 +1,8 @@
 Working Document: [Google Slides Presentation](https://docs.google.com/presentation/d/1IwvDtm2aR7FBweud22uOu3dSagjIRCv4xSVs28aUz0c/edit?usp=sharing)
 
-With styling inspired from: tbd
+Layout as defined below,
+
+with styling inspired from: tbd
 
 
 ![HAWA Wireframes](https://user-images.githubusercontent.com/18235032/167509389-2dbd4e44-3ea9-46ec-8d26-bd1ba80bb456.png)
