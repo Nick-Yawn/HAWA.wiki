@@ -1,6 +1,6 @@
 Welcome to the HAWA wiki!
 
-
+---
 
 **Attention Mod 7 Approval Board:** 
 
