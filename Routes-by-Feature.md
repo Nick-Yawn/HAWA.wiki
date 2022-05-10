@@ -15,11 +15,12 @@
 ### Front-End
 
 - `/projects` Project selection / creation page
-` `/projects/:project_id` single Project entry
+- `/projects/:project_id` single Project entry
 
 ### API
 
 - `GET /api/projects`
+- `GET /api/projects/:project_id`
 - `POST /api/projects`
 - `PUT /api/projects/:project_id`
 - `DELETE /api/projects/:project_id`
@@ -42,10 +43,14 @@
 
 ### Front-End
 
+- `/projects/:project_id/features/:feature_id/routes/:route_id` highlight single Route for editing / deletion
 
 ### API
 
-
+- `GET /api/projects/:project_id` eager loaded on Project Features
+- `POST /api/features/:feature_id/routes`
+- `PUT /api/routes/:route_id`
+- `DELETE /api/routes/:route_id`
 
 # 4: User Stories
 
