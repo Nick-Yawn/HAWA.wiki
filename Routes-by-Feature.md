@@ -134,11 +134,6 @@ WIP
 - `PUT /api/articles/:id`
 - [ deleting Articles is not planned at this time]
 
-# 10: Sockets
+# 10: WebSockets
 
-
-### Front-End
-
-
-### API
-
+WebSockets implementation does not require additional routes, as far as I am aware
