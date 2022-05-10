@@ -15,60 +15,67 @@
 ### Front-End
 
 - `/projects` Project selection / creation page
-- `/projects/:project_id` single Project entry
+- `/projects/:id` single Project entrypoint, includes sub-elements
 
 ### API
 
 - `GET /api/projects`
-- `GET /api/projects/:project_id`
+- `GET /api/projects/:id`
 - `POST /api/projects`
-- `PUT /api/projects/:project_id`
-- `DELETE /api/projects/:project_id`
+- `PUT /api/projects/:id`
+- `DELETE /api/projects/:id`
 
 # 2: Features
 
 ### Front-End
 
-- `/projects/:project_id` displays Features in sidebar
-- `/projects/:project_id/features/:feature_id` highlights single Feature for editing / deletion
+- `/projects/:project_id` Features are interacted with dynamically
 
 ### API
 
 - `GET /api/projects/:project_id` eager loads Features on Project
 - `POST /api/projects/:project_id/features` create a new Feature
-- `PUT /api/features/:feature_id` update Feature
-- `DELETE /api/features/:feature_id` delete Feature
+- `PUT /api/features/:id` update Feature
+- `DELETE /api/features/:id` delete Feature
 
 # 3: Routes
 
 ### Front-End
 
-- `/projects/:project_id/features/:feature_id/routes/:route_id` highlight single Route for editing / deletion
+- `/projects/:project_id` Routes are interacted with dynamically
 
 ### API
 
-- `GET /api/projects/:project_id` eager loaded on Project Features
+- `GET /api/projects/:project_id` eager loaded on Features
 - `POST /api/features/:feature_id/routes`
-- `PUT /api/routes/:route_id`
-- `DELETE /api/routes/:route_id`
+- `PUT /api/routes/:id`
+- `DELETE /api/routes/:id`
 
 # 4: User Stories
 
 ### Front-End
 
+- `/projects/:project_id` User Stories are interacted with dynamically
 
 ### API
 
-
+- `GET /api/projects/:project_id` eager loaded on Routes
+- `POST /api/features/:feature_id/user-stories`
+- `PUT /api/user-stories/:id`
+- `DELETE /api/user-stories/:id`
 
 # 5: Acceptance Criteria
 
 ### Front-End
 
+- `/projects/:project_id` Acceptance Criteria are interacted with dynamically
 
 ### API
 
-
+- `GET /api/projects/:project_id` eager loaded on User Stories
+- `POST /api/user-stories/:user_story_id/acceptance-criteria`
+- `PUT /api/acceptance-criteria/:id`
+- `DELETE /apiacceptance-criteria/:id`
 
 # 6: GitHub Flavored Markdown (GFM) Conversion
 
