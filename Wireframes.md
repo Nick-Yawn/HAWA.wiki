@@ -6,6 +6,7 @@ with styling inspired from: Stripe and Steam's Big Picture Mode:
 
 ![image](https://user-images.githubusercontent.com/18235032/167668757-c66e911a-4a50-4759-a2fc-b8dce07d6620.png)
 ![bigpicture](https://user-images.githubusercontent.com/18235032/167669149-8380f564-579b-4ea6-9364-305965421fec.png)
+![image](https://user-images.githubusercontent.com/18235032/167670834-3e728b2c-0c3f-4e88-a9de-253bed994574.png)
 
 
 
