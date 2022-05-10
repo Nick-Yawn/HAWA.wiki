@@ -46,7 +46,10 @@ As a logged in user which is working on a User Story...
 # 6: GitHub Flavored Markdown (GFM) Conversion
 
 As a user who wishes to convert their defined Project into a GitHub Wiki-compatible format...
-- C - V1: I can create a Conversion with pre-made Templates: Routes by Feature, User Stories by Feature, Acceptance Criteria by User Story
+- C - V1: I can create a Conversion with pre-made Templates: 
+  - Routes by Feature
+  - User Stories by Feature 
+  - Acceptance Criteria by User Story
 - C - V2: I can create a Conversion with a custom Template
 - R - I can see and access prior Conversions
 - U - I can re-convert updated Projects into up-to-date Conversions
