@@ -81,11 +81,15 @@
 
 ### Front-End
 
-- `/projects/:project_id/convert` 
+- `/projects/:project_id/conversions` 
 
 ### API
 
-tbd
+WIP
+- `GET /api/projects/:id` Conversions eager loaded on Projects
+- `POST /api/projects/:id/conversions`
+- `PUT /api/conversions/:id`
+- [ Deleting Conversions is not planned at this time ]
 
 # 7: Sharing
 
@@ -95,7 +99,9 @@ tbd
 
 ### API
 
-- `GET /api/projects/:id/users`
+- `GET /api/projects/:id` Shared users eager loaded on Project
+- `POST /api/projects/:id/users`
+- `DELETE /api/projects/:project_id/users/:user_id`
 
 # 8: Reviews
 
