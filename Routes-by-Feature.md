@@ -29,7 +29,7 @@
 
 ### Front-End
 
-- `/projects/:project_id` Features are interacted with dynamically
+- `/projects/:id` Features are interacted with dynamically
 
 ### API
 
@@ -42,7 +42,7 @@
 
 ### Front-End
 
-- `/projects/:project_id` Routes are interacted with dynamically
+- `/projects/:id` Routes are interacted with dynamically
 
 ### API
 
@@ -55,7 +55,7 @@
 
 ### Front-End
 
-- `/projects/:project_id` User Stories are interacted with dynamically
+- `/projects/:id` User Stories are interacted with dynamically
 
 ### API
 
@@ -68,32 +68,34 @@
 
 ### Front-End
 
-- `/projects/:project_id` Acceptance Criteria are interacted with dynamically
+- `/projects/:id` Acceptance Criteria are interacted with dynamically
 
 ### API
 
 - `GET /api/projects/:project_id` eager loaded on User Stories
 - `POST /api/user-stories/:user_story_id/acceptance-criteria`
 - `PUT /api/acceptance-criteria/:id`
-- `DELETE /apiacceptance-criteria/:id`
+- `DELETE /api/acceptance-criteria/:id`
 
 # 6: GitHub Flavored Markdown (GFM) Conversion
 
 ### Front-End
 
+- `/projects/:project_id/convert` 
 
 ### API
 
-
+tbd
 
 # 7: Sharing
 
 ### Front-End
 
+- `/projects/:id/` sharing interface
 
 ### API
 
-
+- `GET /api/projects/:id/users`
 
 # 8: Reviews
 
