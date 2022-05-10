@@ -29,7 +29,7 @@
 
 ### Front-End
 
-- `/projects/:project_id` displays Features
+- `/projects/:project_id` displays Features in sidebar
 - `/projects/:project_id/features/:feature_id` highlights single Feature for editing / deletion
 
 ### API
