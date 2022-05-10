@@ -107,18 +107,32 @@ WIP
 
 ### Front-End
 
+- `/reviews` Read all reviews
+- `/reviews/new` Create a review
+- `/reviews/:id` View single review, review approval status
+- `/reviews/:id/edit` Edit single review
 
 ### API
 
+- `GET /api/reviews`
+- `POST /api/reviews`
+- `PUT /api/reviews/:id`
+- `DELETE /api/reviews/:id`
 
 # 9: Newsfeed
 
 ### Front-End
 
+- `/` latest article
+- `/articles` all articles
+- `/articles/new` new article form for administrators
 
 ### API
 
-
+- `GET /api/articles`
+- `POST /api/articles`
+- `PUT /api/articles/:id`
+- [ deleting Articles is not planned at this time]
 
 # 10: Sockets
 
