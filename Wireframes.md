@@ -2,7 +2,11 @@ Working Document: [Google Slides Presentation](https://docs.google.com/presentat
 
 Layout as defined below,
 
-with styling inspired from: tbd
+with styling inspired from: Stripe and Steam's Big Picture Mode:
+
+![image](https://user-images.githubusercontent.com/18235032/167668757-c66e911a-4a50-4759-a2fc-b8dce07d6620.png)
+![bigpicture](https://user-images.githubusercontent.com/18235032/167669149-8380f564-579b-4ea6-9364-305965421fec.png)
+
 
 
 ![HAWA Wireframes](https://user-images.githubusercontent.com/18235032/167509389-2dbd4e44-3ea9-46ec-8d26-bd1ba80bb456.png)
