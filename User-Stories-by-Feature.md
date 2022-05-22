@@ -8,7 +8,7 @@
 As a logged-in user...
 - C - I can create a Project with a title
 - R - I can view my Projects
-- U - I can add or edit the Project title, repository link, and live link
+- U - I can edit the Project title
 - D - and Project creator, I can delete my Project if I choose to and I am absolutely sure
 
 # 2: Features
