@@ -1,12 +1,16 @@
-# 0: First Feature! 
-As a user...
-- C -  I can sign up
-- R -  I can see my account
-- C -  alsdkasld
-# 0: Second Feature 
-# 0: Third f 
-- C - As a user, I can do things
-- R - as a user, I can see things
-- D - As a user, I can delete things
-# 0: Fourth 
-# 0: Fifth 
+# 0: User Auth 
+# 1: Boards 
+As a user:
+- C -  I can create a new board
+- R -  I can see my boards
+- U -  I can edit my boards
+- D -  I can delete a board
+# 2: Lists 
+# 3: Cards 
+# 4: Comments 
+As a logged-in user looking at a card:
+- C -  I can add a comment
+- R -  I can see all the comments
+- U -  I can edit my comments
+- D -  I can delete my comments
+# 5: Sharing 
